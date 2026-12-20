@@ -21,8 +21,6 @@ Well-known operators, verified live at each check. `DoT` is the hostname for And
 | AdGuard Unfiltered | https://unfiltered.adguard-dns.com/dns-query | `unfiltered.adguard-dns.com` | None | No logs | AdGuard (CY) | ✅ 295 ms |
 | AdGuard Family | https://family.adguard-dns.com/dns-query | `family.adguard-dns.com` | Ads + adult | No logs | AdGuard (CY) | ✅ 325 ms |
 | NextDNS | https://dns.nextdns.io | `dns.nextdns.io` | Configurable | Configurable | NextDNS (US) | ✅ 120 ms |
-| Mullvad | https://dns.mullvad.net/dns-query | `dns.mullvad.net` | None | No logs | Mullvad (SE) | ❌ |
-| Mullvad AdBlock | https://adblock.dns.mullvad.net/dns-query | `adblock.dns.mullvad.net` | Ads + tracking | No logs | Mullvad (SE) | ❌ |
 | Control D Unfiltered | https://freedns.controld.com/p0 | `p0.freedns.controld.com` | None | No logs | Control D (CA) | ✅ 95 ms |
 | Control D Malware | https://freedns.controld.com/p1 | `p1.freedns.controld.com` | Malware | No logs | Control D (CA) | ✅ 41 ms |
 | Control D Ads+Malware | https://freedns.controld.com/p2 | `p2.freedns.controld.com` | Ads + malware | No logs | Control D (CA) | ✅ 43 ms |
@@ -237,8 +235,6 @@ Well-known operators, verified live at each check. `DoT` is the hostname for And
 | 140.238.202.136.sslip.io | https://140.238.202.136.sslip.io/dns-query | ❌ | — | 2 |
 | 1a.ns.ozer.im | https://1a.ns.ozer.im/dns-query | ❌ | — | 2 |
 | aattwwss.duckdns.org | https://aattwwss.duckdns.org/dns-query | ❌ | — | 2 |
-| adblock.dns.mullvad.net | https://adblock.dns.mullvad.net/dns-query | ❌ | — | 2 |
-| adblock.doh.mullvad.net | https://adblock.doh.mullvad.net/dns-query | ❌ | — | 2 |
 | addguard.greenet.id | https://addguard.greenet.id/dns-query | ❌ | — | 2 |
 | adg.rokh.biz | https://adg.rokh.biz/dns-query | ❌ | — | 2 |
 | adguard-dns.rouga.ch | https://adguard-dns.rouga.ch/dns-query | ❌ | — | 2 |
@@ -463,7 +459,6 @@ Well-known operators, verified live at each check. `DoT` is the hostname for And
 | dns.molinero.dev | https://dns.molinero.dev/dns-query | ❌ | — | 2 |
 | dns.moonssif.com | https://dns.moonssif.com/dns-query | ❌ | — | 2 |
 | dns.msxnet.ru | https://dns.msxnet.ru/dns-query | ❌ | — | 2 |
-| dns.mullvad.net | https://dns.mullvad.net/dns-query | ❌ | — | 2 |
 | dns.multicast | https://dns.multicast/dns-query | ❌ | — | 2 |
 | dns.murgi.de | https://dns.murgi.de/dns-query | ❌ | — | 2 |
 | dns.muxinghe.cn | https://dns.muxinghe.cn/dns-query | ❌ | — | 2 |
@@ -605,7 +600,6 @@ Well-known operators, verified live at each check. `DoT` is the hostname for And
 | doh.killtw.im | https://doh.killtw.im/dns-query | ❌ | — | 2 |
 | doh.lv | https://doh.lv/dns-query | ❌ | — | 2 |
 | doh.moeyk.com | https://doh.moeyk.com/dns-query | ❌ | — | 2 |
-| doh.mullvad.net | https://doh.mullvad.net/dns-query | ❌ | — | 2 |
 | doh.nic.lv | https://doh.nic.lv/dns-query | ❌ | — | 2 |
 | doh.nl.ahadns.net | https://doh.nl.ahadns.net/dns-query | ❌ | — | 2 |
 | doh.onedns.net | https://doh.onedns.net/dns-query | ❌ | — | 2 |

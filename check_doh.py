@@ -2,9 +2,13 @@
 """Check public DoH providers and regenerate README.md.
 
 Method (in order, first success wins):
-  1. RFC 8484 wireformat GET   (?dns=<base64url>)
-  2. RFC 8484 wireformat POST  (application/dns-message)
-  3. dns-json GET              (?name=example.com&type=A)
+  1. RFC 8484 wireformat GET over HTTP/2 (httpx, if installed)
+  2. RFC 8484 wireformat GET   (?dns=<base64url>)
+  3. RFC 8484 wireformat POST  (application/dns-message)
+  4. dns-json GET              (?name=example.com&type=A)
+
+Some providers (Quad9 since Dec 2025, CIRA, ...) switched off
+HTTP/1.1 for DoH and answer 505 to it, so the HTTP/2 attempt matters.
 
 The old checker only used method 3, which many providers (AdGuard,
 AliDNS, ...) reject with HTTP 400, so they were wrongly marked dead.
@@ -32,6 +36,11 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 import requests
+
+try:
+    import httpx
+except ImportError:  # HTTP/2 attempt is skipped without httpx
+    httpx = None
 
 ROOT = Path(__file__).resolve().parent
 PROVIDERS_FILE = ROOT / "DoH provider URLs.txt"
@@ -82,9 +91,33 @@ def failure_reason(exc):
     return "error"
 
 
+def check_http2(base):
+    """One RFC 8484 GET over HTTP/2. Returns (ok, latency, reason)."""
+    start = time.monotonic()
+    try:
+        with httpx.Client(http2=True, timeout=TIMEOUT) as client:
+            resp = client.get(f"{base}?dns={QUERY_B64}",
+                              headers={"Accept": "application/dns-message"})
+    except Exception as exc:  # httpx raises many transport types
+        name = type(exc).__name__.lower()
+        if "timeout" in name:
+            return False, None, "timeout"
+        if "ssl" in str(exc).lower() or "certificate" in str(exc).lower():
+            return False, None, "tls"
+        return False, None, "connect"
+    latency = round((time.monotonic() - start) * 1000)
+    if resp.status_code == 200 and valid_wireformat(resp.content):
+        return True, latency, "ok"
+    return False, None, f"http_{resp.status_code}"
+
+
 def check_provider(url):
     """Return (ok, latency_ms_or_None, reason)."""
     base = url.rstrip("/")
+    if httpx is not None:
+        ok, latency, reason = check_http2(base)
+        if ok:
+            return ok, latency, reason
     attempts = [
         ("get", f"{base}?dns={QUERY_B64}",
          {"headers": {"Accept": "application/dns-message"}}),

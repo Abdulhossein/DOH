@@ -88,22 +88,6 @@
   "operator": "NextDNS (US)"
  },
  {
-  "doh": "https://dns.mullvad.net/dns-query",
-  "dot": "dns.mullvad.net",
-  "filtering": "None",
-  "logging": "No logs",
-  "name": "Mullvad",
-  "operator": "Mullvad (SE)"
- },
- {
-  "doh": "https://adblock.dns.mullvad.net/dns-query",
-  "dot": "adblock.dns.mullvad.net",
-  "filtering": "Ads + tracking",
-  "logging": "No logs",
-  "name": "Mullvad AdBlock",
-  "operator": "Mullvad (SE)"
- },
- {
   "doh": "https://freedns.controld.com/p0",
   "dot": "p0.freedns.controld.com",
   "filtering": "None",
