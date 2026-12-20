@@ -1,0 +1,370 @@
+[
+ {
+  "doh": "https://cloudflare-dns.com/dns-query",
+  "dot": "one.one.one.one",
+  "filtering": "None",
+  "logging": "No logs (audited)",
+  "name": "Cloudflare",
+  "operator": "Cloudflare (US)"
+ },
+ {
+  "doh": "https://security.cloudflare-dns.com/dns-query",
+  "dot": "security.cloudflare-dns.com",
+  "filtering": "Malware",
+  "logging": "No logs (audited)",
+  "name": "Cloudflare Malware",
+  "operator": "Cloudflare (US)"
+ },
+ {
+  "doh": "https://family.cloudflare-dns.com/dns-query",
+  "dot": "family.cloudflare-dns.com",
+  "filtering": "Malware + adult",
+  "logging": "No logs (audited)",
+  "name": "Cloudflare Family",
+  "operator": "Cloudflare (US)"
+ },
+ {
+  "doh": "https://dns.google/dns-query",
+  "dot": "dns.google",
+  "filtering": "None",
+  "logging": "Temporary, anonymized",
+  "name": "Google",
+  "operator": "Google (US)"
+ },
+ {
+  "doh": "https://dns.quad9.net/dns-query",
+  "dot": "dns.quad9.net",
+  "filtering": "Malware",
+  "logging": "No personal data",
+  "name": "Quad9",
+  "operator": "Quad9 Foundation (CH)"
+ },
+ {
+  "doh": "https://dns10.quad9.net/dns-query",
+  "dot": "dns10.quad9.net",
+  "filtering": "None",
+  "logging": "No personal data",
+  "name": "Quad9 Unfiltered",
+  "operator": "Quad9 Foundation (CH)"
+ },
+ {
+  "doh": "https://dns11.quad9.net/dns-query",
+  "dot": "dns11.quad9.net",
+  "filtering": "Malware + ECS",
+  "logging": "No personal data",
+  "name": "Quad9 ECS",
+  "operator": "Quad9 Foundation (CH)"
+ },
+ {
+  "doh": "https://dns.adguard-dns.com/dns-query",
+  "dot": "dns.adguard-dns.com",
+  "filtering": "Ads + tracking",
+  "logging": "No logs",
+  "name": "AdGuard",
+  "operator": "AdGuard (CY)"
+ },
+ {
+  "doh": "https://unfiltered.adguard-dns.com/dns-query",
+  "dot": "unfiltered.adguard-dns.com",
+  "filtering": "None",
+  "logging": "No logs",
+  "name": "AdGuard Unfiltered",
+  "operator": "AdGuard (CY)"
+ },
+ {
+  "doh": "https://family.adguard-dns.com/dns-query",
+  "dot": "family.adguard-dns.com",
+  "filtering": "Ads + adult",
+  "logging": "No logs",
+  "name": "AdGuard Family",
+  "operator": "AdGuard (CY)"
+ },
+ {
+  "doh": "https://dns.nextdns.io",
+  "dot": "dns.nextdns.io",
+  "filtering": "Configurable",
+  "logging": "Configurable",
+  "name": "NextDNS",
+  "operator": "NextDNS (US)"
+ },
+ {
+  "doh": "https://dns.mullvad.net/dns-query",
+  "dot": "dns.mullvad.net",
+  "filtering": "None",
+  "logging": "No logs",
+  "name": "Mullvad",
+  "operator": "Mullvad (SE)"
+ },
+ {
+  "doh": "https://adblock.dns.mullvad.net/dns-query",
+  "dot": "adblock.dns.mullvad.net",
+  "filtering": "Ads + tracking",
+  "logging": "No logs",
+  "name": "Mullvad AdBlock",
+  "operator": "Mullvad (SE)"
+ },
+ {
+  "doh": "https://freedns.controld.com/p0",
+  "dot": "p0.freedns.controld.com",
+  "filtering": "None",
+  "logging": "No logs",
+  "name": "Control D Unfiltered",
+  "operator": "Control D (CA)"
+ },
+ {
+  "doh": "https://freedns.controld.com/p1",
+  "dot": "p1.freedns.controld.com",
+  "filtering": "Malware",
+  "logging": "No logs",
+  "name": "Control D Malware",
+  "operator": "Control D (CA)"
+ },
+ {
+  "doh": "https://freedns.controld.com/p2",
+  "dot": "p2.freedns.controld.com",
+  "filtering": "Ads + malware",
+  "logging": "No logs",
+  "name": "Control D Ads+Malware",
+  "operator": "Control D (CA)"
+ },
+ {
+  "doh": "https://doh.cleanbrowsing.org/doh/family-filter/",
+  "dot": "family-filter-dns.cleanbrowsing.org",
+  "filtering": "Adult + malware",
+  "logging": "No logs",
+  "name": "CleanBrowsing Family",
+  "operator": "CleanBrowsing (US)"
+ },
+ {
+  "doh": "https://doh.cleanbrowsing.org/doh/adult-filter/",
+  "dot": "adult-filter-dns.cleanbrowsing.org",
+  "filtering": "Adult",
+  "logging": "No logs",
+  "name": "CleanBrowsing Adult",
+  "operator": "CleanBrowsing (US)"
+ },
+ {
+  "doh": "https://doh.cleanbrowsing.org/doh/security-filter/",
+  "dot": "security-filter-dns.cleanbrowsing.org",
+  "filtering": "Malware",
+  "logging": "No logs",
+  "name": "CleanBrowsing Security",
+  "operator": "CleanBrowsing (US)"
+ },
+ {
+  "doh": "https://doh.opendns.com/dns-query",
+  "dot": "",
+  "filtering": "None",
+  "logging": "Logs kept",
+  "name": "OpenDNS",
+  "operator": "Cisco (US)"
+ },
+ {
+  "doh": "https://common.dot.dns.yandex.net/dns-query",
+  "dot": "common.dot.dns.yandex.net",
+  "filtering": "None",
+  "logging": "Logs kept",
+  "name": "Yandex",
+  "operator": "Yandex (RU)"
+ },
+ {
+  "doh": "https://safe.dot.dns.yandex.net/dns-query",
+  "dot": "safe.dot.dns.yandex.net",
+  "filtering": "Malware + adult",
+  "logging": "Logs kept",
+  "name": "Yandex Safe",
+  "operator": "Yandex (RU)"
+ },
+ {
+  "doh": "https://dns.alidns.com/dns-query",
+  "dot": "dns.alidns.com",
+  "filtering": "None",
+  "logging": "—",
+  "name": "AliDNS",
+  "operator": "Alibaba (CN)"
+ },
+ {
+  "doh": "https://doh.pub/dns-query",
+  "dot": "dot.pub",
+  "filtering": "None",
+  "logging": "—",
+  "name": "DNSPod (Tencent)",
+  "operator": "Tencent (CN)"
+ },
+ {
+  "doh": "https://doh.360.cn/dns-query",
+  "dot": "",
+  "filtering": "Malware",
+  "logging": "—",
+  "name": "360 Secure DNS",
+  "operator": "Qihoo 360 (CN)"
+ },
+ {
+  "doh": "https://doh.libredns.gr/dns-query",
+  "dot": "dot.libredns.gr",
+  "filtering": "Ads",
+  "logging": "No logs",
+  "name": "LibreDNS",
+  "operator": "LibreDNS (GR)"
+ },
+ {
+  "doh": "https://dns.digitale-gesellschaft.ch/dns-query",
+  "dot": "dns.digitale-gesellschaft.ch",
+  "filtering": "None",
+  "logging": "No logs",
+  "name": "Digitale Gesellschaft",
+  "operator": "Digitale Gesellschaft (CH)"
+ },
+ {
+  "doh": "https://doh.ffmuc.net/dns-query",
+  "dot": "dot.ffmuc.net",
+  "filtering": "None",
+  "logging": "No logs",
+  "name": "Applied Privacy (FFMUC)",
+  "operator": "FFMUC (DE)"
+ },
+ {
+  "doh": "https://doh.dns.sb/dns-query",
+  "dot": "dot.sb",
+  "filtering": "None",
+  "logging": "No logs",
+  "name": "dns.sb",
+  "operator": "dns.sb"
+ },
+ {
+  "doh": "https://basic.rethinkdns.com/dns-query",
+  "dot": "",
+  "filtering": "Configurable",
+  "logging": "No logs",
+  "name": "RethinkDNS Basic",
+  "operator": "RethinkDNS"
+ },
+ {
+  "doh": "https://odvr.nic.cz/doh",
+  "dot": "odvr.nic.cz",
+  "filtering": "None (DNSSEC validating)",
+  "logging": "—",
+  "name": "CZ.NIC ODVR",
+  "operator": "CZ.NIC (CZ)"
+ },
+ {
+  "doh": "https://doh.tiarap.org/dns-query",
+  "dot": "",
+  "filtering": "Ads",
+  "logging": "—",
+  "name": "Tiarap",
+  "operator": "Tiarap"
+ },
+ {
+  "doh": "https://doh.seby.io/dns-query",
+  "dot": "dot.seby.io",
+  "filtering": "Ads",
+  "logging": "—",
+  "name": "Seby",
+  "operator": "Seby"
+ },
+ {
+  "doh": "https://public.dns.iij.jp/dns-query",
+  "dot": "public.dns.iij.jp",
+  "filtering": "None",
+  "logging": "—",
+  "name": "IIJ (Japan)",
+  "operator": "IIJ (JP)"
+ },
+ {
+  "doh": "https://private.canadianshield.cira.ca/dns-query",
+  "dot": "private.canadianshield.cira.ca",
+  "filtering": "None",
+  "logging": "No personal data",
+  "name": "CIRA Canadian Shield",
+  "operator": "CIRA (CA)"
+ },
+ {
+  "doh": "https://protected.canadianshield.cira.ca/dns-query",
+  "dot": "protected.canadianshield.cira.ca",
+  "filtering": "Malware",
+  "logging": "No personal data",
+  "name": "CIRA Protected",
+  "operator": "CIRA (CA)"
+ },
+ {
+  "doh": "https://family.canadianshield.cira.ca/dns-query",
+  "dot": "family.canadianshield.cira.ca",
+  "filtering": "Malware + adult",
+  "logging": "No personal data",
+  "name": "CIRA Family",
+  "operator": "CIRA (CA)"
+ },
+ {
+  "doh": "https://doh.safedns.com/dns-query",
+  "dot": "",
+  "filtering": "Configurable",
+  "logging": "—",
+  "name": "SafeDNS",
+  "operator": "SafeDNS"
+ },
+ {
+  "doh": "https://doh.applied-privacy.net/query",
+  "dot": "dot.applied-privacy.net",
+  "filtering": "None",
+  "logging": "No logs",
+  "name": "Foundation for Applied Privacy",
+  "operator": "Applied Privacy (AT)"
+ },
+ {
+  "doh": "https://anycast.uncensoreddns.org/dns-query",
+  "dot": "anycast.uncensoreddns.org",
+  "filtering": "None",
+  "logging": "No logs",
+  "name": "UncensoredDNS",
+  "operator": "UncensoredDNS (DK)"
+ },
+ {
+  "doh": "https://unfiltered.joindns4.eu/dns-query",
+  "dot": "unfiltered.joindns4.eu",
+  "filtering": "None",
+  "logging": "No personal data",
+  "name": "DNS4EU Unfiltered",
+  "operator": "DNS4EU (EU)"
+ },
+ {
+  "doh": "https://protective.joindns4.eu/dns-query",
+  "dot": "protective.joindns4.eu",
+  "filtering": "Malware",
+  "logging": "No personal data",
+  "name": "DNS4EU Protective",
+  "operator": "DNS4EU (EU)"
+ },
+ {
+  "doh": "https://child.joindns4.eu/dns-query",
+  "dot": "child.joindns4.eu",
+  "filtering": "Malware + adult",
+  "logging": "No personal data",
+  "name": "DNS4EU Child",
+  "operator": "DNS4EU (EU)"
+ },
+ {
+  "doh": "https://dns0.eu/dns-query",
+  "dot": "dns0.eu",
+  "filtering": "Malware",
+  "logging": "No logs",
+  "name": "dns0.eu",
+  "operator": "dns0.eu (FR)"
+ },
+ {
+  "doh": "https://zero.dns0.eu/dns-query",
+  "dot": "zero.dns0.eu",
+  "filtering": "Malware (strict)",
+  "logging": "No logs",
+  "name": "dns0.eu Zero",
+  "operator": "dns0.eu (FR)"
+ },
+ {
+  "doh": "https://kids.dns0.eu/dns-query",
+  "dot": "kids.dns0.eu",
+  "filtering": "Malware + adult",
+  "logging": "No logs",
+  "name": "dns0.eu Kids",
+  "operator": "dns0.eu (FR)"
+ }
+]

@@ -1,0 +1,3456 @@
+{
+ "https://0ms.run/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://140.238.202.136.sslip.io/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://1a.ns.ozer.im/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_400"
+ },
+ "https://8888.google/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://aattwwss.duckdns.org/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://abel.waringer-atg.de/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://ada.openbld.net/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://adb-home.xaoimoon.fr/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://adblock.dns.mullvad.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://adblock.doh.mullvad.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://addguard.greenet.id/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://adg.rokh.biz/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://adguard-dns.rouga.ch/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://adguard.agadez.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://adguard.avdkishore.dev/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://adguard.ddns.network/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_403"
+ },
+ "https://adguard.dekonix.ru/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://adguard.depieri.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_404"
+ },
+ "https://adguard.dessoi.cloud/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://adguard.ef67daisuki.club/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://adguard.fresh-waffles.online/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://adguard.gbrossi.com.br/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://adguard.haneulo.com/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://adguard.ihatemy.live/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://adguard.jfchenier.ca/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://adguard.konikoni428.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://adguard.kss.ovh/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://adguard.lege.despagne.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://adguard.meddy94.de/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://adguard.rowdyengeesje.nl/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://adguard.shuting.idv.tw/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://adguard.spaceindex.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://adguard.spyrisk.fr/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://adguard.yamamoto.ren/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://adguard1.jsanagustin.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_400"
+ },
+ "https://adguard1.leadmon.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_400"
+ },
+ "https://adl.adfilter.net/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://adtec.aidentec.top/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://ag.ff0x.ca/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_404"
+ },
+ "https://ag.ssrahul96.xyz/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "bad_response"
+ },
+ "https://agh.xinfeng16m.top/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://ams.nl.agh-dns.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://ant.dns.qwer.pw/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://anycast.uncensoreddns.org/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_505"
+ },
+ "https://apne1.dns.terumi.club/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://arashi.eu.org/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://area51.mywire.org/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://armorrush.eu.org/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_403"
+ },
+ "https://au01.dns4me.net": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://au02.dns4me.net": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://awan.ftp.sh/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://awan.ftp.sh/no-vice": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://awan.ftp.sh/noporn-cl": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://awan.ftp.sh/unblocked": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://basic.rethinkdns.com/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://blackhole.myon.lu/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://blitz.ahadns.com": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://blitz.ahadns.com/1": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://block.abstergo.it/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://blockerads.multimediaconcept.fr/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://bluemood.me/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_400"
+ },
+ "https://bvo.giize.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://ca01.dns4me.net": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://ca02.dns4me.net": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://chaos.altendorfme.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://chewbacca.meganerd.nl/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://child.joindns4.eu/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://clientdns3.softcom.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://cloud.samutz.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_404"
+ },
+ "https://cloud.tezoi.com/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://cloudflare-dns.com/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://cloudns.bosco.ovh/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_400"
+ },
+ "https://cluster-0.gac.edu/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://cluster-1.gac.edu/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://common.dot.dns.yandex.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://cossxiu.ga/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://cvt-ic-us-adns-001.clearviewtechnology.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://d.apemlegit.my.id/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://d.toairs.com/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://darkness.is.my.waifu.cz/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://dart.kpsn.org/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://darya.persiannit.net/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://de.teradns.org/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dgca.myds.me/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns-doh.dnsforfamily.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_400"
+ },
+ "https://dns-east.tylerwahl.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns-nyc.aaflalo.me/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns-public.ibakerserver.pt/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "bad_response"
+ },
+ "https://dns-secondary.cloudnx.cloud/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_403"
+ },
+ "https://dns.1.bsh4.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.163.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.209.wf/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_502"
+ },
+ "https://dns.23-4.cn/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.240527.xyz": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.360.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.4-the.win/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_404"
+ },
+ "https://dns.51dns.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.52306.org/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.5ososea.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.7sec.com.br/dns-query/": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.7vpn.com/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.aa.net.uk/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_505"
+ },
+ "https://dns.aaronplayzgaming.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_400"
+ },
+ "https://dns.adguard-dns.com/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.adrianlam.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.african/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.akamai.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.alidns.com/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.aliyun.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "bad_response"
+ },
+ "https://dns.almir1904.eu/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_406"
+ },
+ "https://dns.andrewnw.xyz/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_400"
+ },
+ "https://dns.antarctic/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.anycast/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.apigw.online/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.arabic/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.arctic/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.arpa/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.artikel10.org/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.ascii/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.asian/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.atlantic/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.att.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.authoritative/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.aws.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.azure.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.b612.me/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "bad_response"
+ },
+ "https://dns.backup/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.baidu.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://dns.bebasid.com/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.belnet.be/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.bengali/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.benpro.fr/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.binary/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.bitdefender.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_400"
+ },
+ "https://dns.blokada.org/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://dns.bobstrecansky.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.brahma.world/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.broadcast/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.bw.i81.ru/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.cache/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.carson-family.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_400"
+ },
+ "https://dns.cctv.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.centesimal/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.chenu.ch/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.china.cn/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.china.com.cn/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.china.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://dns.china.org.cn/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.china.org/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.chinadaily.com.cn/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://dns.chinagate.cn/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.chinagate/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.chinese/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.chromeina.top/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.circl.lu/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.cisco.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.clanless.ovh/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_400"
+ },
+ "https://dns.cloudns.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.cm.cn/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.cn/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://dns.cnr.cn/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://dns.comcast.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://dns.comeonjames.club/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.comss.one/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.cretu.xyz/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.cri.cn/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.crownor.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.cryptomize.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_526"
+ },
+ "https://dns.cwlys.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.cynthialabs.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_403"
+ },
+ "https://dns.cyol.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.cyrillic/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.d94.xyz/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.d96.info/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.daw.dev/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.decimal/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.decisivedevops.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.decloudus.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_505"
+ },
+ "https://dns.denary/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.devanagari/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.dgea.fr/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://dns.digitale-gesellschaft.ch/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.digitalocean.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.digitalsize.net/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.dns/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.dnshome.de/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.dnspod.cn/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.dnspod.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.dnssec/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.dnsvps.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://dns.dnswarden.com/adblock": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.dnswarden.com/adultfilter": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.dnswarden.com/uncensored": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.doh.best/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.doh/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.dot/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.dreamhost.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.duodecimal/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.dutchwhite.nl/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.ebner.tech/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.ecns.cn/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.edison42.dev/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.edu/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.elemental.software/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.ellichua.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.emiliyan.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.european/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.extrawdw.net/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.fancyorg.at/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.faze.dev/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.filipccz.eu/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_525"
+ },
+ "https://dns.flwagners.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "bad_response"
+ },
+ "https://dns.forwarder/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.foximao.cn/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://dns.froth.zone/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.gateway/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.gcp.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.glorydns.com/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.gmw.cn/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.gnb09.id/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://dns.godaddy.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_404"
+ },
+ "https://dns.goldplate.org/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://dns.google/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.gov/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.greek/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.hafidzradhival.my.id/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.hahnjo.de/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.hanahira.dev::4433/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "error"
+ },
+ "https://dns.hangul/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.hanja/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.haoxuan.xyz/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://dns.hebrew/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.hetzner.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "bad_response"
+ },
+ "https://dns.hexadecimal/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.hinet.net/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.hiragana/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.hk.china.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://dns.hk/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.hostux.net/ads": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.hostux.net/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.huanqiu.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_403"
+ },
+ "https://dns.iamninja.ru/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.ibm.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.ifeng.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.imaicool.com/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.indian/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.indust.me/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.int/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.invisv.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.ipv6dns.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.itdept.pro/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.japanese/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.jd.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "bad_response"
+ },
+ "https://dns.jinwoo.dev/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.joaofidelix.com.br/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.jstockley.com/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.jucker.engineering/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.kamilszczepanski.com/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.kanji/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.karl.one/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://dns.katakana/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.kernel-error.de/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.kescher.at/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.keweon.center/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://dns.korean/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.latin/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.linkr.ninja/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.linode.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.localhost/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "tls"
+ },
+ "https://dns.lsho.top::444/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "error"
+ },
+ "https://dns.maolaohei.xyz/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "bad_response"
+ },
+ "https://dns.meeo.win/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.mikeliu.org/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.mil/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.millesimal/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.mipauns.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.mirror/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.mo.china.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://dns.mo/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.molinero.dev/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://dns.moonssif.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_400"
+ },
+ "https://dns.msxnet.ru/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.mullvad.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://dns.multicast/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.murgi.de/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_400"
+ },
+ "https://dns.muxinghe.cn/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.mzrme.cn/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://dns.namecheap.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.nameserver/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.nas-server.ru/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://dns.nextdns.io": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.ngc7331.top/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.nguyendn.com/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.nhtsky.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.njal.la/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.nonary/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.northamerican/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.novali.date/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.nullgate.net/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.oceanic/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.octal/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.octonary/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.ofdoom.net/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.opnsource.com.au/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.oracle.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.org/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "bad_response"
+ },
+ "https://dns.ovh.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.pacific/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.paesa.es/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.panszelescik.pl/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.people.com.cn/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.pinyin/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.pirate.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.primary/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.privado.ovh/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.privilab.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.proxy/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.pub/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.purbalinggakab.go.id/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.qq.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://dns.quad9.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_505"
+ },
+ "https://dns.quaternary/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.quinary/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.rackspace.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.reckoningslug.name/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.recursive/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.recursor/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.relay/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.resolver/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.rin.sh/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.rkjha.com.np/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_403"
+ },
+ "https://dns.ronc.ru/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_403"
+ },
+ "https://dns.root/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.rotunneling.net/dns-query/public": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.router/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.safeith.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.secondary/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.sellan.fr/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_404"
+ },
+ "https://dns.senary/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.septenary/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.sev.monster/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.shecan.ir/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.silen.org/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.silentlybren.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://dns.simplified/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.sina.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.siry.de/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.skrep.eu/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.slinkyman.net/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.sohu.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://dns.southamerican/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.spil.co.id/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.startupstack.tech/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.stvsk.ml/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.supercluster.io/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "bad_response"
+ },
+ "https://dns.surfshark.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://dns.switch.ch/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "error"
+ },
+ "https://dns.switch/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.syaifullah.com/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.t53.de/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://dns.taiwan.cn/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.taiwan/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.tamil/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.taobao.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.telekom.de/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.tencent.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.tertiary/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.thai/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.therifleman.name/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_400"
+ },
+ "https://dns.timochan.cn/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.tipsy.coffee/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.tls-data.de/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.tracker.ink/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://dns.traditional/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.truong.fi/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.tw.china.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://dns.tw/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.twnic.tw/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.unicast/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.unicode/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.uplenk.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.verizon.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.vietnamese/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.vigesimal/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.vinnyp.xyz/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns.vishalk.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.vmath.my.id/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://dns.vultr.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.wakgood.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.webstor.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.weibo.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.worthmind.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.xinhuanet.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.xunlei.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.yameenassotally.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://dns.youni.win/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.yunmoc.top/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.zhuyin/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns.zxi7.cn/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns0.eu": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns0.eu/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns01.flm9.net/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns1.dnscrypt.ca::453/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "error"
+ },
+ "https://dns1.in-berlin.de/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "error"
+ },
+ "https://dns1.nielsdb.be/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns1.techeasy.org/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns10.quad9.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns11.quad9.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "error"
+ },
+ "https://dns140.zhhz.cc/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns168.zhhz.cc/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dns2.cbio.top/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_400"
+ },
+ "https://dns2.gms.net.id/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://dns64.cloudflare-dns.com/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns64.dns.google/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dns8.org/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "bad_response"
+ },
+ "https://dnsenc.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dnsforge.de/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dnslow.me/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dnsnl-noads.alekberg.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dnsnl.alekberg.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_400"
+ },
+ "https://dnsse-noads.alekberg.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://dnsse.alekberg.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_400"
+ },
+ "https://dnstls.mobik.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_404"
+ },
+ "https://dnsvps.familiamv.ml/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://do.shimul.me/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://dog.dns.qwer.pw/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://doh-01.spectrum.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://doh-02.spectrum.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://doh-2.seby.io/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://doh-ch.blahdns.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://doh-de.blahdns.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_403"
+ },
+ "https://doh-fi.blahdns.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://doh-primary-pool.detoxifypornblocker.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://doh.30x.me/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://doh.360.cn/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://doh.apad.pro/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_403"
+ },
+ "https://doh.applied-privacy.net/query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_505"
+ },
+ "https://doh.beauty/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://doh.boje8.me/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "bad_response"
+ },
+ "https://doh.bortzmeyer.fr": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "error"
+ },
+ "https://doh.bt.com": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_400"
+ },
+ "https://doh.buzz/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://doh.ccb-net.it": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://doh.centraleu.pi-dns.com": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://doh.cert.ee/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://doh.cleanbrowsing.org/doh/adult-filter/": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://doh.cleanbrowsing.org/doh/family-filter/": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://doh.cleanbrowsing.org/doh/security-filter/": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://doh.crypto.sx/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://doh.datacore.ch/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://doh.datahata.by/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://doh.disconnect.app/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://doh.dns.sb/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://doh.dns1.lonet.org/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://doh.dns4all.eu/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://doh.dscloud.me/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://doh.familyshield.opendns.com/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://doh.ffmuc.net/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://doh.futa.gg/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://doh.gcp.pathofgrace.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://doh.ibr.cs.tu-bs.de/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://doh.killtw.im/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://doh.lacontrevoie.fr/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://doh.libredns.gr/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://doh.luigi.nexific.it/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://doh.lv/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://doh.moeyk.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://doh.mullvad.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://doh.nic.lv/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://doh.niyawe.de/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://doh.nl.ahadns.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://doh.onedns.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://doh.opendns.com/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://doh.pub/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://doh.rezhajul.io/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://doh.safedns.com/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://doh.safesurfer.io/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://doh.sb/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://doh.seby.io/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://doh.sungai.stream/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "bad_response"
+ },
+ "https://doh.syshero.org/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "bad_response"
+ },
+ "https://doh.tiar.app/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://doh.tiarap.org/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://doh.vpnglobal.my.id/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://doh.xcom.pro/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://doh.xfinity.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "error"
+ },
+ "https://doh003.280blocker.net/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://doh1.b-cdn.net/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://doh2.gslb2.xfinity.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_400"
+ },
+ "https://doth.huque.com/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://dukun.de/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://edgy-dns.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://esel.stusta.mhn.de/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://eu1.dns.lavate.ch/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://externalmobiel.lekdijk.online/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "bad_response"
+ },
+ "https://family.5ososea.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://family.adguard-dns.com/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://family.canadianshield.cira.ca/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_505"
+ },
+ "https://family.cloudflare-dns.com/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://fr-dns1.bancuh.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "error"
+ },
+ "https://free.shecan.ir/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://freedns.controld.com/family": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://freedns.controld.com/p0": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://freedns.controld.com/p1": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://freedns.controld.com/p2": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://freedns.controld.com/p3": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://freedns.controld.com/x-oisd": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://frog.dns.qwer.pw/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://gateway.fomichev.cloud/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://guard.sntrk.ru/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://gztech.me/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://hermes.ohai.ca/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://hitian.me/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://hole.elbschloss.xyz/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://home27.duckdns.org/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://hoofoo.icu/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://ibuki.cgnat.net/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://ihctw.synology.me/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_404"
+ },
+ "https://irre.li/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://ivnkn.xyz/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "bad_response"
+ },
+ "https://jackyes.ovh/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://jp-dns1.bancuh.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_505"
+ },
+ "https://jp.68360612.xyz/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://jp.tiar.app/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://jp.tiarap.org/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://jurre-home.duckdns.org/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_404"
+ },
+ "https://kaitain.restena.lu/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://keithchung.hopto.org/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://kids.5ososea.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://kids.dns0.eu": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://kids.dns0.eu/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://kilabit.info/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://killads.vpms.xyz/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://korzhov.dev/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://krtekvpn.duckdns.org/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://lastentarvike.fi/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://lindung.pp.ua/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "bad_response"
+ },
+ "https://lindung.pp.ua/family": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "bad_response"
+ },
+ "https://link.altapo.ru/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://lion.dns.qwer.pw/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://lion.yazilimatolye.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "bad_response"
+ },
+ "https://mail.data.haus/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_404"
+ },
+ "https://mailer.amlegion.org/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://mainframe.dewed.de/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://masters-of-cloud.de/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://mozilla.cloudflare-dns.com/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://msr177.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://muli.stusta.mhn.de/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://n0.eu/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://n5.lsasss.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://noads.imbuffering.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_400"
+ },
+ "https://ns.00dani.me/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://ns0.fdn.fr/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_400"
+ },
+ "https://ns1.fdn.fr/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_400"
+ },
+ "https://ns1.flodns.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://ns1.qquack.org/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://ns2.flodns.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://ns3.bit-trail.nl/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://ns3.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://ns3.cx/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://ns3.link/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://nz01.dns4me.net": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://o.rsaikat.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://o1.lt/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://odvr.nic.cz/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://odvr.nic.cz/doh": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://open-resolver1.unima.ac.id/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://open.dns0.eu": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://ora.yingroad.top/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://orau.lz0724.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://ordns.he.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_505"
+ },
+ "https://osefcorp.duckdns.org/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://pdns.faelix.net/": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://per.adfilter.net/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://pi1.node15.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://pihole.aws.ketan.dev/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://pihole.datamatter.co.za/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://pihole1.hoerli.net/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://pihole2.hoerli.net/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://pihole4.hoerli.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://privacy.plumedns.com/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://private.canadianshield.cira.ca/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_505"
+ },
+ "https://pro.shecan.ir/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://protected.canadianshield.cira.ca/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_505"
+ },
+ "https://protective.joindns4.eu/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://ps1.modr.club/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://public.dns.iij.jp/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://puredns.org/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "bad_response"
+ },
+ "https://qlf-doh.inria.fr/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://r1bnc.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_403"
+ },
+ "https://rayneau.fr/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_404"
+ },
+ "https://rdns.faelix.net/": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://res-acst1.absolight.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://res-acst3.absolight.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://resolver.noaddns.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://resolver.r0cket.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_502"
+ },
+ "https://resolver.rferee.dev/dns-query/": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://resolver.unstoppable.io/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://resolver1.absolight.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_406"
+ },
+ "https://resolver3.absolight.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://ric.openbld.net/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://sa01.dns4me.net": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://safe.dot.dns.yandex.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://safeservedns.com/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://sbdns.co.in/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_400"
+ },
+ "https://secure.avastdns.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://secure.onedns.cc/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://securedns.vendorvista.xyz/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "bad_response"
+ },
+ "https://security.cloudflare-dns.com/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://sg-dns1.bancuh.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_505"
+ },
+ "https://sg01.dns4me.net": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://shalenkov.dev/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_404"
+ },
+ "https://sink.nolo.ltd/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://sitdns.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "bad_response"
+ },
+ "https://sky.rethinkdns.com/1": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://storydoh.kinergetica.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://surt.ml/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://syd.adfilter.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://testaghome.meshkov.info/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://thanos.pleumkungz.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://tiger.dns.qwer.pw/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://timmes.nl/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://tj.jamesxue.xyz/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://tk31z.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://tor.vasi.li/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://ttag.dns.nomu.pw/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_400"
+ },
+ "https://tungdnsne.duckdns.org/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://typaza.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://ueni.dyndns.org/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_502"
+ },
+ "https://uk01.dns4me.net": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://unfiltered.adguard-dns.com/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://unfiltered.joindns4.eu/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://us-ny-alula.heliumcloud.cc/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://us01.dns4me.net": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://us02.dns4me.net": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://us1.blissdns.net/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://v2.xm706v.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://virga.pp.ua/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "bad_response"
+ },
+ "https://virga.pp.ua/porn": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "bad_response"
+ },
+ "https://vpn.gosami.xyz/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://vpn.vokuev.org/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://wantaquddin.com/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://www.aizi.app/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://www.c-dns.com/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://www.dnsadguard.co.uk/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://www.morbitzer.de/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://www.muxyuji.ru/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://www.nilanjan.rocks/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://xenergy.cc/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "timeout"
+ },
+ "https://xray.krnl.eu/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://yarp.lefolgoc.net/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://ychen.cf/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://ychen.ga/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://yovbak.com/dns-query": {
+  "consecutive_failures": 0,
+  "last_checked": "2026-12-20",
+  "last_ok": "2026-12-20",
+  "last_reason": "ok"
+ },
+ "https://zero.dns0.eu": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://zero.dns0.eu/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "connect"
+ },
+ "https://zxcvb.pp.ua/dns-query": {
+  "consecutive_failures": 1,
+  "last_checked": "2026-12-20",
+  "last_reason": "http_400"
+ }
+}
