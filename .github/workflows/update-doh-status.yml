@@ -23,7 +23,7 @@ jobs:
           python-version: '3.x'
 
       - name: Install dependencies
-        run: pip install requests pyyaml
+        run: pip install requests
 
       - name: Run DoH status checker
         run: python check_doh.py
@@ -32,6 +32,6 @@ jobs:
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add README.md
+          git add README.md "DoH provider URLs.txt" data/status-history.json data/archived-providers.json
           git diff --staged --quiet || git commit -m "Automatically update DoH status"
           git push
