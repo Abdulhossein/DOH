@@ -1,5 +1,3 @@
-[1] 
-
 import requests
 import re
 import sys
@@ -24,12 +22,13 @@ def check_doh_provider(url, timeout=10):
         return url, False
 
 def load_providers():
-    response = requests.get(PROVIDERS_URL)
+    response = requests.get(PROVIDERS_URL, timeout=30)
     if response.status_code != 200:
         print("Failed to fetch providers list.")
         sys.exit(1)
     providers = [line.strip() for line in response.text.splitlines() if line.strip()]
-    return providers
+    # فایل لیست چند URL تکراری دارد؛ بدون تغییر ترتیب حذفشان می‌کنیم
+    return list(dict.fromkeys(providers))
 
 # ==================== بخش جدید برای بازسازی کامل README ====================
 
@@ -90,6 +89,10 @@ def main():
                 print(f"✗ {url}")
 
     print("\nRegenerating README...")
+    # ترتیب ثابت، تا diff ماهانه README فقط تغییر وضعیت‌ها باشد
+    working_urls.sort()
+    non_working_urls.sort()
+
     # اینجا کل فایل README از نو ساخته می‌شود
     new_readme_content = generate_full_readme(working_urls, non_working_urls)
 
